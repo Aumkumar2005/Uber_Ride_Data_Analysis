@@ -1,0 +1,501 @@
+ride_id,date,pickup_city,dropoff_city,ride_type,distance_km,duration_min,fare_usd,payment_method,driver_rating,weather,status,month,hour,day
+R00001,2025-11-24 03:01:00,Boston,Los Angeles,UberXL,6.97,13.5,15.48,Uber Wallet,3.2,Snow,Completed,November,3,Monday
+R00002,2025-02-17 06:14:00,Denver,New York,Uber Comfort,9.59,26.0,17.92,Debit Card,3.9,Cloudy,Completed,February,6,Monday
+R00003,2025-01-04 05:44:00,Austin,Seattle,Uber Black,7.67,24.1,12.76,Credit Card,3.8,Cloudy,Completed,January,5,Saturday
+R00004,2025-11-06 08:51:00,New York,Denver,Uber Comfort,6.32,19.5,8.84,PayPal,4.7,Fog,Cancelled,November,8,Thursday
+R00005,2025-07-05 18:12:00,San Francisco,New York,Uber Green,10.87,24.0,13.41,Debit Card,4.7,Snow,Completed,July,18,Saturday
+R00006,2025-11-22 11:10:00,Seattle,Austin,UberXL,30.42,84.6,56.91,Credit Card,4.2,Rain,Completed,November,11,Saturday
+R00007,2025-05-06 05:29:00,Austin,Boston,Uber Green,31.22,65.8,43.76,Credit Card,3.5,Clear,Completed,May,5,Tuesday
+R00008,2025-07-25 08:04:00,Los Angeles,Austin,UberXL,29.77,70.1,64.69,Cash,3.3,Rain,Completed,July,8,Friday
+R00009,2025-10-15 17:16:00,Atlanta,Austin,Uber Comfort,18.45,38.9,43.03,Uber Wallet,4.0,Clear,Cancelled,October,17,Wednesday
+R00010,2025-03-20 20:10:00,Austin,San Francisco,Uber Pool,17.67,56.4,30.56,Uber Wallet,4.7,Clear,Completed,March,20,Thursday
+R00011,2025-02-28 21:56:00,Denver,Boston,Uber Green,15.84,35.0,20.01,Credit Card,4.9,Cloudy,No Show,February,21,Friday
+R00012,2025-04-02 16:58:00,San Francisco,Seattle,Uber Green,23.24,48.3,34.71,Debit Card,4.1,Fog,Cancelled,April,16,Wednesday
+R00013,2025-11-03 10:31:00,New York,Chicago,Uber Black,39.64,117.5,54.02,Credit Card,3.5,Fog,Cancelled,November,10,Monday
+R00014,2025-02-13 23:31:00,San Francisco,Atlanta,UberXL,6.47,16.0,12.95,PayPal,4.1,Fog,Completed,February,23,Thursday
+R00015,2025-04-19 17:48:00,Los Angeles,Seattle,Uber Pool,44.79,121.4,68.32,Uber Wallet,3.9,Rain,Completed,April,17,Saturday
+R00016,2025-06-23 00:37:00,Denver,Los Angeles,Uber Comfort,10.53,20.0,20.62,Debit Card,3.1,Clear,Cancelled,June,0,Monday
+R00017,2025-02-06 16:15:00,Boston,Denver,UberXL,24.63,69.3,52.92,Uber Wallet,3.9,Snow,Completed,February,16,Thursday
+R00018,2025-04-08 03:06:00,Austin,Seattle,Uber Pool,18.97,57.1,20.91,Credit Card,3.1,Cloudy,Completed,April,3,Tuesday
+R00019,2025-02-25 07:12:00,Los Angeles,Atlanta,Uber Pool,7.0,14.4,13.01,Credit Card,3.9,Fog,Completed,February,7,Tuesday
+R00020,2025-11-30 17:53:00,New York,Chicago,UberXL,8.15,20.2,12.1,Cash,4.8,Rain,Completed,November,17,Sunday
+R00021,2025-07-19 08:59:00,Miami,Boston,Uber Pool,31.59,89.2,63.1,Cash,3.3,Cloudy,Completed,July,8,Saturday
+R00022,2025-01-30 18:47:00,Denver,New York,Uber Green,14.66,27.4,24.78,Uber Wallet,3.3,Fog,Completed,January,18,Thursday
+R00023,2025-04-06 02:38:00,San Francisco,Boston,Uber Pool,6.1,18.6,9.94,Uber Wallet,3.1,Clear,Completed,April,2,Sunday
+R00024,2025-10-26 18:33:00,Seattle,Boston,UberXL,30.4,68.1,40.36,Debit Card,4.3,Cloudy,Completed,October,18,Sunday
+R00025,2025-02-07 00:29:00,Atlanta,San Francisco,UberX,24.56,61.6,28.83,PayPal,4.8,Rain,Completed,February,0,Friday
+R00026,2025-03-22 14:53:00,Denver,Boston,Uber Comfort,44.29,129.8,72.82,Uber Wallet,3.6,Clear,Cancelled,March,14,Saturday
+R00027,2025-03-10 08:07:00,San Francisco,Atlanta,UberXL,12.84,34.0,26.03,Debit Card,4.4,Cloudy,Completed,March,8,Monday
+R00028,2025-05-09 01:05:00,Austin,Boston,UberX,0.96,2.8,4.16,PayPal,3.3,Snow,Completed,May,1,Friday
+R00029,2025-08-07 17:00:00,San Francisco,Chicago,Uber Green,40.75,104.5,83.39,Uber Wallet,4.1,Snow,Completed,August,17,Thursday
+R00030,2025-06-07 11:57:00,New York,Austin,UberXL,30.95,84.6,44.59,Uber Wallet,4.8,Snow,No Show,June,11,Saturday
+R00031,2025-03-21 07:55:00,Chicago,Los Angeles,Uber Pool,1.9,5.4,5.03,Cash,4.6,Rain,Completed,March,7,Friday
+R00032,2025-12-26 03:24:00,New York,Denver,UberXL,9.62,29.7,15.53,Debit Card,3.4,Rain,Completed,December,3,Friday
+R00033,2025-05-23 02:49:00,Boston,Austin,Uber Green,23.32,64.2,49.06,PayPal,4.9,Clear,Cancelled,May,2,Friday
+R00034,2025-05-14 05:37:00,Boston,New York,UberX,27.17,62.1,54.73,Cash,4.2,Fog,Completed,May,5,Wednesday
+R00035,2025-10-23 06:16:00,New York,Miami,UberX,23.78,69.7,45.14,Debit Card,3.7,Clear,Cancelled,October,6,Thursday
+R00036,2025-06-19 19:20:00,San Francisco,Seattle,Uber Comfort,14.47,34.3,23.09,PayPal,4.1,Rain,Completed,June,19,Thursday
+R00037,2025-07-14 21:47:00,Chicago,Seattle,Uber Pool,25.02,45.1,34.35,Cash,4.6,Fog,Completed,July,21,Monday
+R00038,2025-08-27 14:28:00,Los Angeles,Atlanta,Uber Pool,35.88,112.8,69.12,Credit Card,3.6,Fog,Completed,August,14,Wednesday
+R00039,2025-05-01 21:19:00,Los Angeles,Boston,UberXL,1.88,4.0,5.35,Credit Card,3.9,Fog,Completed,May,21,Thursday
+R00040,2025-12-23 12:31:00,Austin,Los Angeles,UberXL,29.8,53.9,58.41,Credit Card,4.6,Rain,Completed,December,12,Tuesday
+R00041,2025-12-23 16:29:00,New York,Atlanta,UberXL,41.35,81.5,46.88,Cash,4.3,Fog,Completed,December,16,Tuesday
+R00042,2025-08-15 19:52:00,Denver,Austin,Uber Comfort,20.51,41.5,43.93,Cash,3.5,Rain,Completed,August,19,Friday
+R00043,2025-05-22 16:31:00,Los Angeles,Seattle,Uber Pool,4.22,9.3,7.79,PayPal,4.8,Clear,Completed,May,16,Thursday
+R00044,2025-04-29 12:44:00,Chicago,Boston,UberX,19.14,43.3,31.32,Credit Card,3.4,Snow,Completed,April,12,Tuesday
+R00045,2025-10-27 22:01:00,Atlanta,Austin,Uber Pool,1.06,2.4,4.49,Cash,4.1,Fog,Completed,October,22,Monday
+R00046,2025-04-23 15:14:00,Boston,Miami,Uber Pool,2.08,4.7,6.21,Cash,4.4,Snow,Cancelled,April,15,Wednesday
+R00047,2025-11-15 17:01:00,Austin,New York,UberX,29.21,58.1,46.32,Credit Card,3.5,Cloudy,Completed,November,17,Saturday
+R00048,2025-06-17 10:48:00,Austin,Boston,Uber Pool,11.95,22.9,13.56,Uber Wallet,3.1,Cloudy,Completed,June,10,Tuesday
+R00049,2025-02-05 20:02:00,New York,Boston,UberXL,37.89,101.2,48.35,Cash,4.3,Fog,Cancelled,February,20,Wednesday
+R00050,2025-08-27 22:16:00,Seattle,Chicago,Uber Comfort,27.64,78.7,31.49,Debit Card,4.9,Clear,Completed,August,22,Wednesday
+R00051,2025-06-09 18:43:00,Austin,Miami,Uber Green,9.57,25.2,21.45,Debit Card,3.2,Cloudy,Cancelled,June,18,Monday
+R00052,2025-11-04 03:50:00,Atlanta,New York,Uber Black,24.35,66.4,26.6,PayPal,3.0,Snow,Completed,November,3,Tuesday
+R00053,2025-02-24 13:23:00,Miami,Chicago,Uber Pool,8.59,21.7,17.49,Uber Wallet,4.6,Fog,Completed,February,13,Monday
+R00054,2025-08-27 13:52:00,Atlanta,Boston,Uber Black,38.45,113.9,41.44,Cash,3.5,Snow,Completed,August,13,Wednesday
+R00055,2025-12-09 12:21:00,New York,Denver,Uber Black,8.84,18.5,19.62,PayPal,3.6,Fog,Completed,December,12,Tuesday
+R00056,2025-05-22 17:00:00,Denver,Los Angeles,UberX,11.47,27.2,21.1,Debit Card,4.4,Snow,Completed,May,17,Thursday
+R00057,2025-01-09 02:18:00,Los Angeles,Miami,Uber Green,11.55,31.5,18.44,Uber Wallet,4.1,Snow,No Show,January,2,Thursday
+R00058,2025-10-09 10:22:00,Miami,Boston,Uber Black,11.91,23.4,16.2,Credit Card,4.5,Rain,Completed,October,10,Thursday
+R00059,2025-09-05 08:46:00,Atlanta,Denver,Uber Comfort,13.31,25.8,17.84,Debit Card,3.7,Cloudy,Completed,September,8,Friday
+R00060,2025-10-01 04:17:00,New York,San Francisco,Uber Comfort,13.71,42.8,26.21,Cash,3.2,Clear,Completed,October,4,Wednesday
+R00061,2025-08-29 15:28:00,Seattle,Chicago,UberX,11.96,36.0,15.04,Credit Card,3.8,Clear,Completed,August,15,Friday
+R00062,2025-12-18 01:09:00,Chicago,Seattle,UberX,44.73,87.9,87.21,Uber Wallet,4.2,Fog,Completed,December,1,Thursday
+R00063,2025-09-25 12:28:00,Miami,Boston,Uber Comfort,44.56,99.3,78.58,Uber Wallet,4.9,Clear,Cancelled,September,12,Thursday
+R00064,2025-04-17 20:13:00,Boston,San Francisco,UberXL,11.4,29.3,15.08,Cash,3.9,Fog,Completed,April,20,Thursday
+R00065,2025-01-17 07:18:00,Boston,Denver,UberX,31.18,96.5,62.5,Uber Wallet,4.3,Rain,Completed,January,7,Friday
+R00066,2025-10-06 07:41:00,Chicago,Seattle,UberXL,3.96,8.0,7.65,Uber Wallet,4.8,Snow,Completed,October,7,Monday
+R00067,2025-12-19 09:44:00,Austin,Boston,Uber Comfort,24.67,59.5,43.88,Cash,4.5,Fog,Completed,December,9,Friday
+R00068,2025-02-16 07:43:00,Atlanta,New York,Uber Green,37.11,96.7,72.71,Debit Card,3.9,Snow,Cancelled,February,7,Sunday
+R00069,2025-04-03 18:27:00,Miami,San Francisco,Uber Pool,16.18,36.7,31.16,Debit Card,3.7,Snow,Completed,April,18,Thursday
+R00070,2025-07-25 17:02:00,Miami,San Francisco,Uber Black,11.96,23.5,25.28,Uber Wallet,4.6,Clear,Completed,July,17,Friday
+R00071,2025-10-05 14:26:00,New York,Boston,Uber Comfort,16.79,48.0,31.26,Credit Card,3.4,Fog,Completed,October,14,Sunday
+R00072,2025-05-28 14:56:00,Miami,San Francisco,UberX,43.81,116.2,55.56,Debit Card,3.6,Clear,Completed,May,14,Wednesday
+R00073,2025-02-17 07:53:00,San Francisco,Denver,UberX,29.43,59.3,64.67,PayPal,4.0,Cloudy,Completed,February,7,Monday
+R00074,2025-09-05 15:15:00,Miami,Atlanta,UberXL,17.75,54.9,30.2,Debit Card,4.7,Cloudy,Completed,September,15,Friday
+R00075,2025-08-01 10:59:00,Denver,Boston,UberX,13.3,29.5,24.62,Cash,4.7,Snow,Completed,August,10,Friday
+R00076,2025-06-26 10:35:00,Denver,Austin,Uber Pool,42.03,126.8,93.92,Debit Card,4.1,Rain,Cancelled,June,10,Thursday
+R00077,2025-07-30 01:20:00,Miami,Austin,Uber Pool,44.49,129.4,80.25,Debit Card,4.0,Clear,Completed,July,1,Wednesday
+R00078,2025-10-30 10:55:00,San Francisco,Denver,UberX,24.05,58.7,46.73,Cash,4.7,Rain,Completed,October,10,Thursday
+R00079,2025-05-16 10:39:00,Austin,San Francisco,Uber Black,38.47,115.5,56.13,PayPal,4.3,Snow,Cancelled,May,10,Friday
+R00080,2025-01-19 19:04:00,Los Angeles,Seattle,UberXL,33.81,81.4,37.26,Credit Card,3.9,Cloudy,Cancelled,January,19,Sunday
+R00081,2025-01-24 10:50:00,New York,Seattle,Uber Black,17.37,34.8,30.13,Uber Wallet,4.4,Rain,Completed,January,10,Friday
+R00082,2025-02-10 19:55:00,Austin,Los Angeles,Uber Pool,41.15,82.3,64.2,PayPal,3.9,Clear,Cancelled,February,19,Monday
+R00083,2025-08-27 09:43:00,Denver,Chicago,UberX,20.32,46.4,36.31,Cash,4.4,Snow,Completed,August,9,Wednesday
+R00084,2025-04-12 12:54:00,Miami,San Francisco,UberXL,17.66,40.7,25.19,PayPal,3.0,Snow,Completed,April,12,Saturday
+R00085,2025-10-17 21:49:00,New York,Denver,Uber Black,35.09,74.5,70.66,Debit Card,4.3,Fog,Completed,October,21,Friday
+R00086,2025-12-04 21:53:00,Chicago,San Francisco,Uber Green,29.37,65.6,45.76,Uber Wallet,3.7,Rain,Completed,December,21,Thursday
+R00087,2025-06-01 10:47:00,Austin,Chicago,UberXL,6.64,17.0,16.86,Uber Wallet,4.0,Cloudy,Completed,June,10,Sunday
+R00088,2025-05-12 15:51:00,Boston,Austin,UberX,21.5,41.0,42.93,Debit Card,4.7,Snow,No Show,May,15,Monday
+R00089,2025-10-13 11:05:00,Austin,New York,Uber Black,24.52,59.7,46.02,PayPal,4.2,Cloudy,Completed,October,11,Monday
+R00090,2025-04-30 15:01:00,Atlanta,Denver,Uber Black,41.25,87.0,43.02,Cash,4.8,Cloudy,Completed,April,15,Wednesday
+R00091,2025-03-01 04:02:00,New York,Seattle,Uber Pool,5.93,12.6,11.98,Cash,3.9,Fog,Completed,March,4,Saturday
+R00092,2025-03-21 13:41:00,San Francisco,Denver,Uber Comfort,18.84,59.0,20.26,PayPal,3.4,Snow,No Show,March,13,Friday
+R00093,2025-07-05 03:43:00,Seattle,Atlanta,Uber Green,16.65,39.3,21.59,Credit Card,4.9,Snow,Completed,July,3,Saturday
+R00094,2025-04-19 20:40:00,Atlanta,New York,UberX,35.58,76.2,40.35,Uber Wallet,3.4,Fog,Completed,April,20,Saturday
+R00095,2025-04-21 07:21:00,Chicago,New York,Uber Black,38.74,77.6,43.91,PayPal,4.6,Clear,Completed,April,7,Monday
+R00096,2025-01-14 04:00:00,Seattle,Los Angeles,Uber Comfort,15.11,30.9,17.13,Cash,4.1,Clear,Completed,January,4,Tuesday
+R00097,2025-07-05 16:37:00,San Francisco,Denver,Uber Comfort,10.59,28.2,22.04,Uber Wallet,3.6,Clear,Completed,July,16,Saturday
+R00098,2025-09-03 12:27:00,San Francisco,Denver,Uber Green,41.01,78.0,43.72,Uber Wallet,3.3,Rain,Completed,September,12,Wednesday
+R00099,2025-11-21 18:35:00,Seattle,Miami,Uber Comfort,24.25,59.1,43.41,Credit Card,4.6,Clear,Cancelled,November,18,Friday
+R00100,2025-11-30 17:46:00,Los Angeles,Miami,Uber Pool,40.05,95.3,81.62,Cash,3.8,Clear,Completed,November,17,Sunday
+R00101,2025-06-10 21:16:00,Seattle,Chicago,Uber Green,41.6,78.8,84.92,Credit Card,3.9,Cloudy,Completed,June,21,Tuesday
+R00102,2025-10-12 01:37:00,Denver,Atlanta,Uber Black,30.41,72.2,64.41,Cash,4.7,Clear,No Show,October,1,Sunday
+R00103,2025-11-04 09:22:00,San Francisco,Atlanta,UberXL,7.64,18.9,17.79,PayPal,4.7,Cloudy,Completed,November,9,Tuesday
+R00104,2025-05-23 18:14:00,Austin,Atlanta,Uber Comfort,27.92,75.4,28.58,PayPal,3.1,Cloudy,Completed,May,18,Friday
+R00105,2025-06-08 10:22:00,New York,Los Angeles,UberXL,25.83,61.0,30.51,Credit Card,3.2,Fog,Completed,June,10,Sunday
+R00106,2025-08-03 14:21:00,Chicago,Austin,Uber Black,32.69,94.4,56.04,Credit Card,4.8,Rain,Completed,August,14,Sunday
+R00107,2025-11-13 01:43:00,San Francisco,Seattle,Uber Pool,30.06,74.5,46.83,PayPal,3.4,Fog,Completed,November,1,Thursday
+R00108,2025-08-09 03:18:00,Atlanta,Miami,Uber Comfort,30.29,56.4,45.33,Uber Wallet,3.1,Rain,Completed,August,3,Saturday
+R00109,2025-04-19 04:48:00,Boston,Seattle,Uber Black,6.1,15.2,11.41,Debit Card,3.8,Rain,Completed,April,4,Saturday
+R00110,2025-12-09 11:04:00,Austin,New York,Uber Pool,1.63,5.0,5.79,Uber Wallet,3.9,Snow,Completed,December,11,Tuesday
+R00111,2025-08-02 09:07:00,Austin,New York,Uber Black,8.4,26.3,15.08,PayPal,3.2,Clear,Completed,August,9,Saturday
+R00112,2025-10-29 12:33:00,San Francisco,Miami,Uber Black,33.76,71.2,67.08,Credit Card,4.0,Clear,Completed,October,12,Wednesday
+R00113,2025-04-10 11:22:00,Chicago,Boston,UberX,7.27,15.1,14.74,Credit Card,3.4,Snow,Completed,April,11,Thursday
+R00114,2025-10-16 18:28:00,Atlanta,Seattle,Uber Green,14.77,35.7,24.8,PayPal,4.6,Fog,Completed,October,18,Thursday
+R00115,2025-09-17 02:19:00,Miami,Denver,UberX,3.31,9.8,5.81,Credit Card,4.2,Fog,Completed,September,2,Wednesday
+R00116,2025-10-25 17:50:00,New York,Denver,Uber Comfort,29.61,66.6,47.46,Debit Card,4.9,Snow,Completed,October,17,Saturday
+R00117,2025-06-25 22:05:00,Denver,Chicago,UberX,11.75,28.4,19.79,Uber Wallet,4.2,Cloudy,Completed,June,22,Wednesday
+R00118,2025-05-25 12:26:00,Seattle,New York,Uber Green,29.41,55.7,32.58,Cash,3.6,Fog,Cancelled,May,12,Sunday
+R00119,2025-06-20 02:37:00,Chicago,Austin,Uber Black,43.57,121.0,63.91,Uber Wallet,4.4,Clear,Completed,June,2,Friday
+R00120,2025-07-12 20:50:00,Seattle,Chicago,Uber Green,31.87,99.6,72.5,Uber Wallet,3.2,Snow,Completed,July,20,Saturday
+R00121,2025-01-10 11:19:00,Chicago,Boston,Uber Black,42.69,105.9,53.49,Debit Card,3.3,Cloudy,Completed,January,11,Friday
+R00122,2025-02-21 16:49:00,Denver,Atlanta,UberX,30.06,91.0,53.71,Uber Wallet,3.8,Rain,Completed,February,16,Friday
+R00123,2025-12-21 19:51:00,Chicago,Denver,UberX,18.96,52.1,25.42,Cash,4.2,Snow,Completed,December,19,Sunday
+R00124,2025-05-03 09:51:00,Miami,Los Angeles,Uber Black,30.78,80.0,47.83,PayPal,4.6,Fog,Completed,May,9,Saturday
+R00125,2025-03-24 06:51:00,Atlanta,Chicago,Uber Black,3.11,7.7,6.8,Credit Card,4.4,Fog,Cancelled,March,6,Monday
+R00126,2025-05-26 02:48:00,Chicago,Seattle,Uber Pool,40.81,81.9,62.44,Debit Card,4.6,Cloudy,Cancelled,May,2,Monday
+R00127,2025-08-01 01:25:00,Denver,Seattle,UberXL,17.87,34.2,23.8,PayPal,4.9,Cloudy,Completed,August,1,Friday
+R00128,2025-03-12 01:18:00,Miami,Chicago,Uber Green,21.53,57.3,47.23,Credit Card,3.5,Rain,Completed,March,1,Wednesday
+R00129,2025-11-08 16:27:00,San Francisco,Seattle,UberXL,14.11,26.3,22.9,Uber Wallet,3.9,Clear,Completed,November,16,Saturday
+R00130,2025-09-13 19:34:00,New York,Atlanta,Uber Comfort,11.49,23.0,19.25,Uber Wallet,3.7,Fog,Completed,September,19,Saturday
+R00131,2025-12-07 21:05:00,Denver,Seattle,UberX,42.94,110.0,85.05,Uber Wallet,4.1,Snow,Cancelled,December,21,Sunday
+R00132,2025-01-23 20:24:00,Seattle,Boston,Uber Green,1.52,4.4,4.55,Credit Card,4.5,Cloudy,Completed,January,20,Thursday
+R00133,2025-06-30 17:21:00,Chicago,Denver,Uber Green,21.95,45.1,26.1,Cash,3.1,Rain,Completed,June,17,Monday
+R00134,2025-04-13 01:20:00,Boston,Atlanta,Uber Pool,44.52,114.0,57.23,Debit Card,3.6,Clear,Cancelled,April,1,Sunday
+R00135,2025-06-19 08:07:00,Seattle,Miami,Uber Pool,33.65,102.7,49.7,Debit Card,4.0,Snow,Completed,June,8,Thursday
+R00136,2025-09-23 08:51:00,San Francisco,Miami,UberX,19.83,63.3,25.0,PayPal,3.6,Clear,Completed,September,8,Tuesday
+R00137,2025-06-01 09:28:00,Atlanta,Austin,UberXL,31.29,71.7,32.38,PayPal,4.2,Snow,Completed,June,9,Sunday
+R00138,2025-01-30 02:42:00,Austin,Seattle,Uber Comfort,36.21,99.6,79.94,Debit Card,4.7,Snow,Completed,January,2,Thursday
+R00139,2025-02-04 07:49:00,Seattle,Austin,Uber Pool,42.77,78.9,49.52,Cash,4.9,Cloudy,Completed,February,7,Tuesday
+R00140,2025-02-09 18:08:00,Denver,Seattle,Uber Pool,14.7,32.2,34.09,Credit Card,4.5,Snow,Completed,February,18,Sunday
+R00141,2025-10-15 03:16:00,Boston,Denver,UberXL,44.84,98.6,96.28,Cash,3.4,Rain,Cancelled,October,3,Wednesday
+R00142,2025-08-20 05:57:00,Miami,San Francisco,Uber Green,43.57,138.6,79.54,Credit Card,4.1,Cloudy,Cancelled,August,5,Wednesday
+R00143,2025-03-22 22:45:00,Chicago,Austin,Uber Comfort,10.71,34.0,23.17,Debit Card,4.6,Clear,Completed,March,22,Saturday
+R00144,2025-10-21 11:29:00,Denver,Chicago,Uber Comfort,39.88,75.5,59.03,Cash,4.1,Snow,Completed,October,11,Tuesday
+R00145,2025-02-07 04:20:00,San Francisco,Denver,Uber Pool,30.86,70.4,65.5,Uber Wallet,4.3,Rain,Completed,February,4,Friday
+R00146,2025-03-08 13:32:00,New York,Chicago,Uber Comfort,7.56,15.4,12.48,Debit Card,3.7,Fog,Cancelled,March,13,Saturday
+R00147,2025-02-10 08:12:00,Denver,Boston,UberXL,28.43,75.6,31.54,Debit Card,4.2,Fog,Completed,February,8,Monday
+R00148,2025-12-04 19:46:00,Atlanta,Seattle,Uber Comfort,2.62,7.9,5.13,Uber Wallet,3.5,Rain,Completed,December,19,Thursday
+R00149,2025-08-02 19:40:00,New York,Denver,Uber Green,24.91,67.2,34.7,Debit Card,4.6,Snow,Completed,August,19,Saturday
+R00150,2025-02-07 22:03:00,Chicago,Denver,Uber Pool,22.2,46.3,39.99,PayPal,4.7,Cloudy,Completed,February,22,Friday
+R00151,2025-06-26 12:08:00,Seattle,Atlanta,Uber Comfort,5.49,11.7,8.32,Cash,3.5,Clear,Completed,June,12,Thursday
+R00152,2025-07-16 19:26:00,Los Angeles,Chicago,Uber Black,42.07,118.2,50.75,Debit Card,4.0,Fog,Completed,July,19,Wednesday
+R00153,2025-06-07 15:01:00,San Francisco,Miami,Uber Comfort,21.01,44.9,37.34,Credit Card,3.1,Snow,Completed,June,15,Saturday
+R00154,2025-12-01 21:30:00,Boston,Atlanta,UberX,38.25,91.9,80.81,PayPal,4.5,Cloudy,Completed,December,21,Monday
+R00155,2025-01-27 18:35:00,Los Angeles,Austin,Uber Comfort,13.56,31.7,22.64,Uber Wallet,3.6,Fog,Completed,January,18,Monday
+R00156,2025-03-02 04:06:00,Austin,Seattle,Uber Black,25.46,58.9,30.19,Uber Wallet,4.0,Fog,Completed,March,4,Sunday
+R00157,2025-01-20 04:45:00,Seattle,Denver,Uber Comfort,21.0,55.6,35.47,PayPal,4.9,Cloudy,Completed,January,4,Monday
+R00158,2025-11-12 23:53:00,Boston,Austin,Uber Comfort,37.41,95.2,70.64,PayPal,3.9,Clear,Completed,November,23,Wednesday
+R00159,2025-12-11 03:26:00,Atlanta,Boston,Uber Green,39.35,105.5,68.45,PayPal,4.9,Fog,Completed,December,3,Thursday
+R00160,2025-01-27 18:30:00,Chicago,Atlanta,Uber Green,32.68,94.3,48.06,Debit Card,3.1,Clear,Completed,January,18,Monday
+R00161,2025-08-14 10:26:00,Chicago,Miami,Uber Green,9.81,24.5,19.13,Cash,4.7,Clear,Completed,August,10,Thursday
+R00162,2025-09-23 06:35:00,Seattle,Denver,Uber Comfort,17.46,54.8,28.65,Uber Wallet,3.7,Cloudy,Completed,September,6,Tuesday
+R00163,2025-12-15 20:51:00,Boston,Denver,UberXL,43.11,94.4,58.03,PayPal,4.5,Rain,Completed,December,20,Monday
+R00164,2025-09-08 10:30:00,Seattle,Atlanta,Uber Green,12.89,25.4,25.44,Cash,4.8,Snow,Completed,September,10,Monday
+R00165,2025-03-16 09:02:00,Boston,San Francisco,Uber Black,41.64,113.2,80.43,Debit Card,3.4,Fog,Completed,March,9,Sunday
+R00166,2025-10-15 22:17:00,Chicago,San Francisco,Uber Comfort,33.55,71.6,34.91,Uber Wallet,3.5,Rain,Completed,October,22,Wednesday
+R00167,2025-07-31 10:45:00,Miami,San Francisco,Uber Green,34.87,63.0,58.83,Debit Card,3.8,Snow,Completed,July,10,Thursday
+R00168,2025-04-13 09:20:00,Boston,New York,UberX,29.63,63.0,57.62,Credit Card,4.8,Rain,Completed,April,9,Sunday
+R00169,2025-04-01 01:53:00,Austin,Denver,UberXL,42.2,132.8,91.28,Credit Card,3.0,Fog,Completed,April,1,Tuesday
+R00170,2025-06-21 09:29:00,Denver,Atlanta,Uber Pool,40.11,79.7,64.89,PayPal,3.4,Clear,Completed,June,9,Saturday
+R00171,2025-08-23 20:16:00,Chicago,New York,Uber Green,15.7,34.7,30.39,Debit Card,3.4,Snow,Completed,August,20,Saturday
+R00172,2025-09-21 10:05:00,Austin,San Francisco,UberXL,44.19,109.1,96.03,Credit Card,3.5,Rain,Completed,September,10,Sunday
+R00173,2025-05-17 10:19:00,Atlanta,New York,Uber Black,29.69,82.2,31.62,Credit Card,3.9,Rain,Completed,May,10,Saturday
+R00174,2025-09-15 22:49:00,Boston,San Francisco,Uber Green,41.29,91.4,72.65,Debit Card,4.9,Snow,Completed,September,22,Monday
+R00175,2025-11-07 11:26:00,Denver,Miami,Uber Comfort,36.25,107.1,71.03,Uber Wallet,4.7,Clear,Completed,November,11,Friday
+R00176,2025-09-28 22:23:00,San Francisco,Chicago,UberX,37.43,114.7,46.02,Uber Wallet,3.3,Cloudy,Cancelled,September,22,Sunday
+R00177,2025-08-15 03:43:00,Los Angeles,Denver,UberX,40.53,98.2,41.91,Debit Card,4.0,Snow,Completed,August,3,Friday
+R00178,2025-10-14 14:43:00,Boston,New York,Uber Pool,12.05,21.7,16.76,Credit Card,3.1,Cloudy,Completed,October,14,Tuesday
+R00179,2025-10-05 01:59:00,San Francisco,Denver,UberX,13.49,27.7,17.02,Cash,3.7,Snow,Completed,October,1,Sunday
+R00180,2025-07-13 12:05:00,Denver,Chicago,Uber Green,38.82,76.3,87.54,Cash,4.1,Rain,Completed,July,12,Sunday
+R00181,2025-01-12 09:29:00,Denver,Austin,Uber Comfort,17.56,37.3,28.82,Debit Card,3.6,Clear,Completed,January,9,Sunday
+R00182,2025-12-05 13:39:00,New York,Boston,UberXL,3.77,9.9,8.08,Credit Card,3.5,Clear,Completed,December,13,Friday
+R00183,2025-04-30 17:13:00,New York,Los Angeles,Uber Comfort,44.71,95.1,96.0,Uber Wallet,3.6,Fog,Completed,April,17,Wednesday
+R00184,2025-06-14 07:19:00,Chicago,Atlanta,UberXL,19.08,41.7,33.48,Uber Wallet,4.8,Rain,Completed,June,7,Saturday
+R00185,2025-08-07 17:31:00,New York,Austin,Uber Green,30.47,88.4,42.55,Cash,3.8,Cloudy,Completed,August,17,Thursday
+R00186,2025-10-03 15:15:00,Los Angeles,Seattle,Uber Green,7.18,17.6,9.5,Cash,4.9,Fog,Completed,October,15,Friday
+R00187,2025-07-18 07:16:00,Los Angeles,Austin,Uber Green,4.29,10.4,8.43,Uber Wallet,4.4,Rain,Completed,July,7,Friday
+R00188,2025-07-13 21:38:00,Atlanta,New York,UberX,9.12,26.1,19.3,Uber Wallet,3.4,Rain,Cancelled,July,21,Sunday
+R00189,2025-06-20 09:58:00,New York,Boston,UberXL,43.32,85.1,97.78,Cash,4.8,Fog,Completed,June,9,Friday
+R00190,2025-07-23 07:35:00,Seattle,Boston,Uber Pool,21.41,58.0,30.35,PayPal,4.0,Snow,Completed,July,7,Wednesday
+R00191,2025-08-29 10:58:00,Los Angeles,Austin,Uber Black,19.1,49.4,25.18,Debit Card,3.0,Fog,Cancelled,August,10,Friday
+R00192,2025-10-24 23:26:00,Boston,Chicago,UberXL,15.38,35.9,33.0,Cash,4.1,Cloudy,Completed,October,23,Friday
+R00193,2025-09-08 23:41:00,Miami,Denver,UberXL,33.19,76.1,38.41,Uber Wallet,4.0,Fog,No Show,September,23,Monday
+R00194,2025-01-31 16:02:00,San Francisco,New York,UberX,19.03,56.7,25.35,Debit Card,3.0,Fog,Completed,January,16,Friday
+R00195,2025-01-31 19:40:00,Atlanta,Miami,Uber Green,22.36,40.5,38.66,Credit Card,3.0,Cloudy,Completed,January,19,Friday
+R00196,2025-05-27 00:32:00,Austin,Chicago,UberX,41.38,104.9,52.7,Uber Wallet,4.1,Cloudy,Completed,May,0,Tuesday
+R00197,2025-07-23 02:23:00,Austin,Denver,Uber Comfort,11.55,32.1,17.4,Credit Card,4.3,Clear,Completed,July,2,Wednesday
+R00198,2025-07-14 12:35:00,Miami,New York,Uber Green,1.22,2.5,4.39,Cash,4.3,Cloudy,Completed,July,12,Monday
+R00199,2025-02-18 16:58:00,New York,Boston,UberXL,40.64,112.5,69.02,PayPal,3.1,Clear,Completed,February,16,Tuesday
+R00200,2025-05-24 17:36:00,New York,Los Angeles,Uber Black,1.49,3.1,4.12,Cash,4.9,Cloudy,Completed,May,17,Saturday
+R00201,2025-05-04 18:53:00,Austin,Atlanta,Uber Black,17.77,50.4,36.75,Credit Card,4.0,Cloudy,Completed,May,18,Sunday
+R00202,2025-08-12 07:53:00,San Francisco,Austin,Uber Comfort,34.79,109.1,51.75,PayPal,3.1,Cloudy,Completed,August,7,Tuesday
+R00203,2025-08-19 15:14:00,Seattle,Atlanta,Uber Pool,19.89,54.7,37.48,Credit Card,4.5,Cloudy,Completed,August,15,Tuesday
+R00204,2025-02-07 02:17:00,Chicago,Miami,Uber Green,35.45,71.5,52.36,PayPal,3.2,Clear,Cancelled,February,2,Friday
+R00205,2025-08-16 11:48:00,Boston,San Francisco,UberXL,4.66,11.2,10.07,Uber Wallet,3.8,Clear,Completed,August,11,Saturday
+R00206,2025-10-11 02:38:00,Atlanta,Seattle,Uber Pool,1.35,3.2,5.08,Uber Wallet,4.8,Rain,Completed,October,2,Saturday
+R00207,2025-03-28 21:24:00,Chicago,Los Angeles,Uber Black,14.11,35.1,16.36,Cash,3.6,Cloudy,Completed,March,21,Friday
+R00208,2025-02-09 11:16:00,Los Angeles,Denver,Uber Comfort,28.06,68.5,32.7,Credit Card,4.9,Cloudy,Completed,February,11,Sunday
+R00209,2025-07-14 10:28:00,Seattle,Miami,Uber Green,43.86,87.3,60.26,Debit Card,4.0,Rain,No Show,July,10,Monday
+R00210,2025-06-13 09:47:00,Miami,Los Angeles,Uber Black,17.42,51.3,27.08,Credit Card,4.9,Rain,Completed,June,9,Friday
+R00211,2025-10-07 05:43:00,Denver,New York,Uber Green,21.2,59.2,33.66,PayPal,4.7,Clear,Completed,October,5,Tuesday
+R00212,2025-07-29 21:31:00,Chicago,Seattle,UberXL,11.97,24.1,19.86,Cash,3.1,Fog,Completed,July,21,Tuesday
+R00213,2025-07-25 17:32:00,Austin,Atlanta,UberX,35.75,82.3,76.29,Uber Wallet,4.2,Clear,Completed,July,17,Friday
+R00214,2025-05-08 21:42:00,Seattle,Chicago,Uber Green,27.88,72.2,50.97,Cash,4.9,Cloudy,No Show,May,21,Thursday
+R00215,2025-08-09 03:00:00,San Francisco,Seattle,UberXL,23.37,59.0,41.17,Uber Wallet,3.4,Cloudy,Completed,August,3,Saturday
+R00216,2025-12-14 18:44:00,Denver,Chicago,Uber Black,44.9,111.2,60.15,Credit Card,3.2,Rain,Completed,December,18,Sunday
+R00217,2025-06-25 14:50:00,Los Angeles,Atlanta,Uber Pool,16.19,31.4,32.27,Cash,3.6,Cloudy,Completed,June,14,Wednesday
+R00218,2025-12-30 03:01:00,Seattle,San Francisco,Uber Green,36.16,112.2,69.85,Uber Wallet,3.3,Rain,Completed,December,3,Tuesday
+R00219,2025-08-07 14:14:00,Austin,Chicago,UberXL,29.11,70.0,29.8,Uber Wallet,4.8,Snow,Completed,August,14,Thursday
+R00220,2025-07-19 00:45:00,Los Angeles,Boston,Uber Black,34.05,99.8,35.91,Credit Card,4.6,Fog,Completed,July,0,Saturday
+R00221,2025-06-16 06:29:00,San Francisco,Seattle,Uber Green,38.93,98.8,69.88,Uber Wallet,3.8,Snow,Completed,June,6,Monday
+R00222,2025-06-28 11:54:00,Miami,Chicago,Uber Green,32.0,70.9,56.86,Credit Card,4.3,Cloudy,Completed,June,11,Saturday
+R00223,2025-06-06 03:11:00,Seattle,Chicago,Uber Comfort,17.97,47.4,32.1,Cash,3.4,Fog,Completed,June,3,Friday
+R00224,2025-11-27 05:35:00,Chicago,Denver,Uber Black,7.0,15.7,12.9,Credit Card,4.7,Clear,Completed,November,5,Thursday
+R00225,2025-04-10 12:35:00,Denver,Miami,Uber Pool,31.06,74.0,64.37,Cash,3.3,Fog,Completed,April,12,Thursday
+R00226,2025-04-23 09:02:00,Boston,Los Angeles,Uber Comfort,13.56,39.2,24.68,Cash,4.1,Clear,Completed,April,9,Wednesday
+R00227,2025-05-18 17:52:00,Seattle,Atlanta,UberX,34.39,83.2,43.22,Cash,3.2,Rain,Completed,May,17,Sunday
+R00228,2025-01-17 14:16:00,Seattle,San Francisco,Uber Pool,39.05,76.7,78.86,Debit Card,4.6,Fog,Completed,January,14,Friday
+R00229,2025-12-30 19:40:00,Austin,Chicago,Uber Comfort,6.95,14.5,10.62,Credit Card,4.1,Fog,Completed,December,19,Tuesday
+R00230,2025-10-03 05:20:00,Boston,Seattle,Uber Comfort,12.62,37.9,30.03,Credit Card,3.3,Snow,Cancelled,October,5,Friday
+R00231,2025-05-22 20:08:00,Chicago,Boston,UberXL,32.24,95.4,63.43,Cash,4.0,Fog,Completed,May,20,Thursday
+R00232,2025-11-18 13:24:00,Miami,San Francisco,Uber Green,35.92,103.3,53.64,PayPal,4.4,Cloudy,Completed,November,13,Tuesday
+R00233,2025-09-07 10:37:00,New York,Chicago,Uber Green,43.77,117.7,81.57,Credit Card,4.6,Snow,Completed,September,10,Sunday
+R00234,2025-08-08 06:31:00,Boston,Austin,Uber Black,15.73,41.0,28.23,Cash,4.6,Clear,Completed,August,6,Friday
+R00235,2025-11-17 14:01:00,San Francisco,Los Angeles,Uber Pool,20.98,66.9,33.05,Debit Card,4.8,Cloudy,Completed,November,14,Monday
+R00236,2025-05-21 02:41:00,Seattle,Boston,UberX,17.24,52.8,21.73,Cash,4.3,Rain,Completed,May,2,Wednesday
+R00237,2025-02-16 22:06:00,New York,Boston,Uber Pool,4.24,11.2,9.18,Cash,3.0,Cloudy,Completed,February,22,Sunday
+R00238,2025-08-05 22:08:00,Miami,San Francisco,UberXL,17.73,50.1,20.82,PayPal,3.7,Cloudy,Completed,August,22,Tuesday
+R00239,2025-03-10 20:43:00,Chicago,San Francisco,Uber Comfort,25.7,68.2,31.11,PayPal,4.4,Rain,Cancelled,March,20,Monday
+R00240,2025-11-12 21:28:00,Los Angeles,San Francisco,UberX,6.99,13.8,15.42,PayPal,4.9,Cloudy,Completed,November,21,Wednesday
+R00241,2025-05-07 08:41:00,San Francisco,Boston,Uber Comfort,27.36,76.9,37.26,Credit Card,4.7,Cloudy,Completed,May,8,Wednesday
+R00242,2025-11-07 16:12:00,Austin,Boston,Uber Green,3.21,9.8,9.37,Cash,3.8,Rain,Completed,November,16,Friday
+R00243,2025-11-01 02:33:00,New York,Austin,Uber Black,6.63,19.9,13.37,PayPal,4.1,Rain,Completed,November,2,Saturday
+R00244,2025-02-07 00:37:00,San Francisco,New York,Uber Black,10.34,32.0,24.56,Cash,4.0,Fog,Completed,February,0,Friday
+R00245,2025-08-05 22:25:00,San Francisco,Atlanta,Uber Comfort,28.03,61.3,39.02,Uber Wallet,4.8,Rain,Completed,August,22,Tuesday
+R00246,2025-07-20 18:40:00,San Francisco,Seattle,Uber Green,20.14,63.1,26.87,Debit Card,3.2,Snow,Completed,July,18,Sunday
+R00247,2025-11-10 19:03:00,Boston,Chicago,UberX,1.36,2.7,3.74,Cash,4.9,Fog,Completed,November,19,Monday
+R00248,2025-05-13 05:23:00,Chicago,Seattle,Uber Green,39.98,115.1,40.01,Cash,3.5,Clear,Completed,May,5,Tuesday
+R00249,2025-10-23 20:04:00,Miami,Denver,Uber Comfort,16.72,41.8,29.87,PayPal,3.3,Clear,Cancelled,October,20,Thursday
+R00250,2025-12-12 23:07:00,Los Angeles,Atlanta,UberX,2.75,8.3,5.85,Cash,3.7,Rain,Completed,December,23,Friday
+R00251,2025-01-19 17:51:00,Austin,Los Angeles,Uber Black,11.77,36.3,17.99,Credit Card,4.1,Clear,Completed,January,17,Sunday
+R00252,2025-01-27 05:14:00,Denver,New York,Uber Pool,3.85,9.4,7.38,PayPal,3.7,Fog,Completed,January,5,Monday
+R00253,2025-07-08 06:18:00,Atlanta,Boston,Uber Green,28.32,69.4,49.77,Cash,5.0,Rain,Completed,July,6,Tuesday
+R00254,2025-10-07 07:09:00,New York,Miami,UberX,11.1,25.4,24.61,Credit Card,4.9,Clear,Completed,October,7,Tuesday
+R00255,2025-07-12 23:46:00,Boston,San Francisco,UberXL,24.22,51.7,39.79,Credit Card,4.9,Rain,Completed,July,23,Saturday
+R00256,2025-02-17 01:58:00,Los Angeles,Atlanta,Uber Pool,31.78,73.8,71.36,Credit Card,4.2,Fog,Completed,February,1,Monday
+R00257,2025-07-21 02:37:00,Atlanta,New York,Uber Pool,30.08,59.6,40.98,PayPal,4.9,Snow,Completed,July,2,Monday
+R00258,2025-06-17 10:28:00,Boston,Los Angeles,UberX,42.51,84.6,83.32,Credit Card,3.3,Rain,Completed,June,10,Tuesday
+R00259,2025-06-10 13:07:00,Denver,Seattle,UberXL,20.77,50.9,44.21,Credit Card,3.3,Cloudy,Completed,June,13,Tuesday
+R00260,2025-12-23 19:02:00,Los Angeles,Austin,UberXL,4.83,10.4,9.08,Uber Wallet,3.1,Cloudy,Completed,December,19,Tuesday
+R00261,2025-03-31 00:25:00,Miami,Atlanta,Uber Green,25.12,48.5,28.44,Debit Card,3.2,Clear,Completed,March,0,Monday
+R00262,2025-04-24 04:12:00,Austin,Seattle,Uber Green,28.66,77.5,49.99,PayPal,4.8,Clear,Completed,April,4,Thursday
+R00263,2025-02-03 06:57:00,Miami,Chicago,UberX,40.8,120.8,56.81,Credit Card,4.9,Clear,Completed,February,6,Monday
+R00264,2025-10-21 13:52:00,Austin,Denver,UberX,17.72,42.5,26.6,Debit Card,3.5,Snow,Cancelled,October,13,Tuesday
+R00265,2025-01-18 19:39:00,Atlanta,Los Angeles,Uber Green,13.84,32.9,24.86,Credit Card,3.2,Snow,Completed,January,19,Saturday
+R00266,2025-04-13 20:56:00,Denver,Los Angeles,Uber Green,44.74,114.6,43.9,Cash,4.6,Cloudy,Completed,April,20,Sunday
+R00267,2025-09-06 11:58:00,Atlanta,Denver,Uber Black,17.97,36.9,26.12,Debit Card,3.1,Cloudy,Completed,September,11,Saturday
+R00268,2025-08-30 16:22:00,Atlanta,Los Angeles,UberXL,5.23,14.2,9.02,Credit Card,4.5,Rain,Completed,August,16,Saturday
+R00269,2025-07-18 11:59:00,Chicago,Los Angeles,UberXL,26.99,79.0,51.27,Uber Wallet,3.1,Cloudy,Cancelled,July,11,Friday
+R00270,2025-10-16 04:36:00,Los Angeles,Denver,Uber Comfort,14.46,36.0,17.21,Debit Card,4.2,Clear,Completed,October,4,Thursday
+R00271,2025-01-01 10:58:00,Atlanta,Los Angeles,UberXL,15.86,32.5,33.32,PayPal,3.1,Rain,Completed,January,10,Wednesday
+R00272,2025-03-14 03:54:00,Denver,Seattle,UberX,17.31,54.0,26.98,Credit Card,3.7,Cloudy,Completed,March,3,Friday
+R00273,2025-03-22 23:27:00,Miami,Seattle,UberXL,32.06,82.9,68.43,Uber Wallet,4.6,Rain,Completed,March,23,Saturday
+R00274,2025-03-31 12:19:00,Boston,Chicago,UberXL,33.01,103.3,72.92,Cash,4.7,Fog,Completed,March,12,Monday
+R00275,2025-11-05 10:58:00,Atlanta,Los Angeles,Uber Green,25.8,80.3,30.44,Credit Card,3.5,Cloudy,Completed,November,10,Wednesday
+R00276,2025-02-15 22:42:00,Seattle,Denver,UberX,12.52,26.9,14.87,PayPal,4.6,Clear,Completed,February,22,Saturday
+R00277,2025-08-13 23:26:00,Chicago,Miami,Uber Pool,39.77,91.1,57.7,Cash,4.6,Fog,Completed,August,23,Wednesday
+R00278,2025-12-18 07:10:00,Miami,San Francisco,UberX,13.83,31.1,32.06,Credit Card,3.7,Snow,Completed,December,7,Thursday
+R00279,2025-02-08 17:57:00,San Francisco,Austin,Uber Comfort,44.35,135.3,83.03,Cash,4.9,Rain,Completed,February,17,Saturday
+R00280,2025-08-11 05:03:00,San Francisco,Austin,UberXL,43.87,104.1,73.58,Uber Wallet,3.5,Cloudy,Completed,August,5,Monday
+R00281,2025-02-19 01:25:00,Atlanta,Denver,Uber Pool,7.59,17.5,13.55,PayPal,4.6,Fog,Completed,February,1,Wednesday
+R00282,2025-02-19 00:13:00,Chicago,Seattle,UberX,21.73,42.6,44.23,Cash,4.0,Cloudy,Completed,February,0,Wednesday
+R00283,2025-10-06 12:11:00,Seattle,Miami,Uber Black,9.05,16.9,15.82,PayPal,3.5,Cloudy,Completed,October,12,Monday
+R00284,2025-03-19 22:42:00,San Francisco,Chicago,Uber Green,16.0,40.9,37.09,Uber Wallet,3.5,Clear,Completed,March,22,Wednesday
+R00285,2025-09-25 13:34:00,Miami,Los Angeles,Uber Pool,14.01,33.0,30.66,Credit Card,4.0,Fog,Completed,September,13,Thursday
+R00286,2025-12-13 19:09:00,San Francisco,Denver,UberXL,42.75,87.0,52.75,Debit Card,3.3,Snow,Completed,December,19,Saturday
+R00287,2025-12-16 13:12:00,Chicago,Seattle,Uber Black,41.06,126.5,43.03,Cash,4.1,Fog,Completed,December,13,Tuesday
+R00288,2025-05-22 16:29:00,New York,Atlanta,Uber Pool,5.77,11.6,11.94,Uber Wallet,4.5,Clear,Cancelled,May,16,Thursday
+R00289,2025-10-16 03:50:00,Boston,Atlanta,Uber Black,39.6,85.9,71.85,Uber Wallet,4.2,Clear,Completed,October,3,Thursday
+R00290,2025-07-26 04:39:00,Atlanta,Austin,UberX,18.29,55.4,35.38,Credit Card,4.5,Cloudy,Cancelled,July,4,Saturday
+R00291,2025-01-11 10:52:00,Boston,Seattle,Uber Black,38.05,114.2,70.62,Debit Card,3.3,Snow,Completed,January,10,Saturday
+R00292,2025-06-14 08:46:00,Austin,San Francisco,UberXL,20.32,62.6,31.54,Cash,4.5,Cloudy,Completed,June,8,Saturday
+R00293,2025-09-21 05:04:00,Boston,Atlanta,Uber Pool,6.8,20.3,16.39,Credit Card,3.3,Rain,Completed,September,5,Sunday
+R00294,2025-05-08 01:29:00,New York,Austin,Uber Green,9.6,22.2,16.93,Cash,4.3,Clear,Completed,May,1,Thursday
+R00295,2025-05-04 11:31:00,Atlanta,Miami,UberXL,43.26,106.6,72.44,PayPal,3.3,Cloudy,Completed,May,11,Sunday
+R00296,2025-12-19 02:18:00,New York,Miami,UberX,8.0,20.8,19.74,Debit Card,4.3,Rain,Completed,December,2,Friday
+R00297,2025-07-29 16:01:00,New York,Denver,UberXL,29.41,77.7,29.29,PayPal,4.2,Cloudy,Completed,July,16,Tuesday
+R00298,2025-12-30 20:17:00,Austin,Miami,Uber Black,21.09,44.4,29.76,Uber Wallet,4.6,Snow,Completed,December,20,Tuesday
+R00299,2025-01-04 16:42:00,Seattle,Atlanta,Uber Green,27.04,59.4,50.89,Cash,3.1,Cloudy,Completed,January,16,Saturday
+R00300,2025-05-22 08:41:00,Boston,Los Angeles,UberXL,23.66,50.5,25.54,Uber Wallet,3.8,Cloudy,Completed,May,8,Thursday
+R00301,2025-01-14 20:31:00,Boston,Seattle,Uber Pool,18.68,52.9,33.47,Uber Wallet,4.6,Cloudy,Completed,January,20,Tuesday
+R00302,2025-04-24 21:34:00,Miami,Seattle,Uber Comfort,14.07,28.7,27.19,Uber Wallet,3.4,Clear,Completed,April,21,Thursday
+R00303,2025-05-13 23:51:00,Denver,Chicago,Uber Green,40.56,110.2,50.72,Debit Card,4.5,Cloudy,Completed,May,23,Tuesday
+R00304,2025-06-19 11:16:00,Atlanta,Boston,Uber Pool,38.42,94.5,80.35,Uber Wallet,4.2,Fog,Completed,June,11,Thursday
+R00305,2025-04-10 16:07:00,Austin,Atlanta,Uber Black,19.06,57.5,23.39,Debit Card,3.7,Fog,Cancelled,April,16,Thursday
+R00306,2025-08-23 04:20:00,Chicago,San Francisco,Uber Pool,15.5,49.3,22.77,Credit Card,3.0,Cloudy,Completed,August,4,Saturday
+R00307,2025-03-28 18:48:00,Chicago,Denver,UberX,6.52,15.7,12.01,Cash,4.9,Snow,Completed,March,18,Friday
+R00308,2025-10-01 06:46:00,Seattle,New York,Uber Black,34.25,87.1,34.12,Credit Card,4.3,Rain,Completed,October,6,Wednesday
+R00309,2025-06-26 09:08:00,San Francisco,Miami,Uber Comfort,26.82,54.5,55.36,PayPal,4.9,Snow,Completed,June,9,Thursday
+R00310,2025-11-02 16:21:00,Austin,Chicago,Uber Black,44.83,111.5,86.56,Debit Card,4.9,Snow,Completed,November,16,Sunday
+R00311,2025-04-25 23:08:00,Los Angeles,New York,Uber Comfort,23.1,45.6,44.64,Credit Card,3.8,Cloudy,Completed,April,23,Friday
+R00312,2025-11-16 01:38:00,New York,Chicago,Uber Green,37.76,70.5,42.17,Cash,3.8,Fog,Completed,November,1,Sunday
+R00313,2025-12-26 04:13:00,New York,Seattle,Uber Pool,30.05,82.0,40.09,Uber Wallet,4.4,Snow,Completed,December,4,Friday
+R00314,2025-02-23 16:46:00,Atlanta,San Francisco,Uber Black,5.84,11.4,9.26,Debit Card,4.6,Fog,No Show,February,16,Sunday
+R00315,2025-07-03 22:26:00,Boston,Chicago,UberX,25.03,77.0,47.42,Cash,3.7,Clear,Completed,July,22,Thursday
+R00316,2025-02-15 03:53:00,Atlanta,Miami,UberXL,42.77,123.7,45.17,Credit Card,4.8,Rain,Completed,February,3,Saturday
+R00317,2025-06-01 08:29:00,New York,Chicago,UberXL,39.44,118.0,56.46,PayPal,3.9,Clear,Completed,June,8,Sunday
+R00318,2025-01-24 00:54:00,Chicago,Los Angeles,Uber Black,16.6,40.1,30.86,Credit Card,3.7,Cloudy,Completed,January,0,Friday
+R00319,2025-07-25 12:29:00,Boston,Miami,Uber Green,38.4,112.1,69.45,Debit Card,3.2,Clear,No Show,July,12,Friday
+R00320,2025-03-23 03:26:00,Atlanta,Miami,Uber Comfort,30.78,63.2,45.4,PayPal,4.2,Rain,Completed,March,3,Sunday
+R00321,2025-09-07 03:56:00,Austin,Denver,UberX,3.6,9.8,5.8,Uber Wallet,4.5,Fog,Completed,September,3,Sunday
+R00322,2025-04-25 21:55:00,Seattle,Atlanta,Uber Comfort,31.22,83.2,48.17,Debit Card,4.0,Snow,Completed,April,21,Friday
+R00323,2025-10-13 19:03:00,New York,Los Angeles,Uber Comfort,38.32,114.7,80.3,Credit Card,4.5,Cloudy,Completed,October,19,Monday
+R00324,2025-05-23 01:32:00,Los Angeles,Atlanta,Uber Green,17.54,51.6,20.08,Cash,4.6,Snow,Completed,May,1,Friday
+R00325,2025-09-13 14:20:00,San Francisco,Denver,Uber Green,29.68,57.7,45.12,Uber Wallet,4.1,Clear,Completed,September,14,Saturday
+R00326,2025-11-13 20:19:00,Denver,Atlanta,UberXL,29.73,72.5,42.43,Credit Card,4.6,Snow,Completed,November,20,Thursday
+R00327,2025-11-14 19:30:00,Seattle,Denver,UberX,5.11,13.9,7.11,PayPal,4.7,Cloudy,Completed,November,19,Friday
+R00328,2025-07-11 22:06:00,New York,Los Angeles,Uber Pool,7.01,19.7,15.38,Credit Card,3.5,Rain,Completed,July,22,Friday
+R00329,2025-07-21 06:29:00,Los Angeles,Austin,UberX,34.27,63.9,61.55,Uber Wallet,3.2,Snow,Completed,July,6,Monday
+R00330,2025-10-29 16:08:00,Miami,New York,Uber Comfort,33.34,85.8,51.26,Uber Wallet,4.0,Fog,Completed,October,16,Wednesday
+R00331,2025-04-01 22:37:00,Chicago,Los Angeles,UberX,17.92,47.3,39.19,Uber Wallet,4.8,Snow,No Show,April,22,Tuesday
+R00332,2025-12-21 07:17:00,Austin,Seattle,Uber Black,20.82,41.4,32.41,Uber Wallet,3.6,Fog,Cancelled,December,7,Sunday
+R00333,2025-12-31 23:59:00,Denver,Los Angeles,UberXL,10.07,28.2,20.55,Debit Card,5.0,Rain,Completed,December,23,Wednesday
+R00334,2025-12-22 20:20:00,San Francisco,Austin,Uber Comfort,22.03,57.3,41.43,Cash,4.3,Fog,Completed,December,20,Monday
+R00335,2025-08-05 00:33:00,San Francisco,New York,Uber Pool,7.22,19.8,10.87,Debit Card,5.0,Cloudy,Completed,August,0,Tuesday
+R00336,2025-02-01 22:50:00,Boston,Los Angeles,Uber Comfort,2.23,6.6,4.8,Uber Wallet,4.7,Fog,Completed,February,22,Saturday
+R00337,2025-09-19 22:18:00,New York,Miami,Uber Pool,19.21,55.8,36.9,Uber Wallet,3.1,Cloudy,Completed,September,22,Friday
+R00338,2025-08-15 07:58:00,Seattle,Atlanta,Uber Green,27.47,79.3,61.66,PayPal,3.9,Clear,Completed,August,7,Friday
+R00339,2025-03-30 23:32:00,San Francisco,Miami,UberX,19.74,50.9,23.6,Uber Wallet,4.7,Clear,Completed,March,23,Sunday
+R00340,2025-12-30 04:02:00,Chicago,Austin,Uber Comfort,3.05,9.5,7.69,PayPal,4.0,Fog,Completed,December,4,Tuesday
+R00341,2025-02-07 22:20:00,Denver,Los Angeles,UberXL,23.81,69.1,28.86,Uber Wallet,4.1,Clear,Completed,February,22,Friday
+R00342,2025-04-20 21:21:00,Seattle,Austin,Uber Black,10.46,29.8,19.13,Uber Wallet,4.6,Clear,Completed,April,21,Sunday
+R00343,2025-06-27 14:15:00,Atlanta,Los Angeles,UberX,30.97,69.7,67.25,Credit Card,3.8,Fog,Completed,June,14,Friday
+R00344,2025-01-13 16:52:00,Seattle,Atlanta,Uber Comfort,20.49,38.1,44.87,Debit Card,3.6,Clear,Cancelled,January,16,Monday
+R00345,2025-03-27 17:34:00,New York,Chicago,UberXL,30.43,87.7,64.1,Cash,4.7,Rain,Completed,March,17,Thursday
+R00346,2025-12-26 23:49:00,Austin,San Francisco,Uber Green,31.12,57.1,59.51,Credit Card,3.2,Clear,Completed,December,23,Friday
+R00347,2025-05-09 17:04:00,Atlanta,Los Angeles,Uber Black,18.82,45.8,29.33,PayPal,3.0,Clear,Completed,May,17,Friday
+R00348,2025-11-25 23:39:00,San Francisco,New York,Uber Green,38.29,88.1,61.99,PayPal,4.6,Cloudy,Completed,November,23,Tuesday
+R00349,2025-05-25 14:24:00,Austin,New York,Uber Pool,7.71,16.3,16.92,Uber Wallet,3.6,Rain,Completed,May,14,Sunday
+R00350,2025-11-28 11:00:00,Denver,Atlanta,UberXL,6.25,11.3,12.97,Uber Wallet,4.1,Clear,Completed,November,11,Friday
+R00351,2025-06-26 06:26:00,Denver,Chicago,UberXL,8.93,23.8,13.47,Credit Card,3.4,Fog,Cancelled,June,6,Thursday
+R00352,2025-10-09 14:41:00,Denver,San Francisco,Uber Black,30.49,65.6,37.77,Uber Wallet,4.0,Cloudy,Completed,October,14,Thursday
+R00353,2025-12-10 20:15:00,San Francisco,Seattle,Uber Comfort,3.89,8.1,8.46,PayPal,4.2,Cloudy,Completed,December,20,Wednesday
+R00354,2025-03-20 18:36:00,Seattle,Austin,Uber Pool,8.25,18.5,18.35,Cash,3.6,Cloudy,Completed,March,18,Thursday
+R00355,2025-06-19 15:29:00,Miami,Seattle,Uber Black,22.32,43.6,41.32,Credit Card,4.7,Rain,Cancelled,June,15,Thursday
+R00356,2025-04-11 08:46:00,San Francisco,Chicago,UberX,38.35,102.9,77.53,Uber Wallet,3.8,Fog,Completed,April,8,Friday
+R00357,2025-01-19 17:16:00,Denver,Atlanta,Uber Pool,29.7,59.6,44.38,Uber Wallet,4.5,Cloudy,Completed,January,17,Sunday
+R00358,2025-09-14 16:05:00,Austin,Seattle,Uber Comfort,1.27,2.7,5.23,Uber Wallet,4.4,Fog,Completed,September,16,Sunday
+R00359,2025-03-23 05:36:00,Atlanta,Chicago,Uber Green,33.15,103.3,34.08,Cash,3.5,Cloudy,Completed,March,5,Sunday
+R00360,2025-01-22 21:13:00,Denver,Seattle,Uber Pool,21.56,52.5,23.21,PayPal,3.2,Fog,Completed,January,21,Wednesday
+R00361,2025-05-21 23:16:00,Atlanta,Denver,Uber Comfort,8.48,23.0,14.16,Credit Card,4.0,Snow,No Show,May,23,Wednesday
+R00362,2025-04-25 16:25:00,Seattle,Austin,Uber Pool,35.84,109.0,35.06,Debit Card,3.9,Rain,Completed,April,16,Friday
+R00363,2025-11-26 08:13:00,Chicago,Los Angeles,UberXL,16.81,47.1,20.21,Debit Card,3.8,Cloudy,Completed,November,8,Wednesday
+R00364,2025-09-04 21:30:00,Miami,Los Angeles,Uber Comfort,7.93,23.5,9.87,Credit Card,3.3,Fog,Completed,September,21,Thursday
+R00365,2025-11-19 16:02:00,Atlanta,Chicago,UberX,8.15,25.2,15.31,Cash,4.2,Fog,Completed,November,16,Wednesday
+R00366,2025-12-05 09:05:00,Los Angeles,Denver,Uber Comfort,44.68,134.7,52.62,Cash,4.2,Fog,Completed,December,9,Friday
+R00367,2025-04-04 19:42:00,Denver,Boston,UberXL,32.81,74.8,51.37,Uber Wallet,3.1,Snow,Completed,April,19,Friday
+R00368,2025-02-25 00:12:00,Denver,Atlanta,Uber Green,19.35,38.9,22.34,Cash,4.8,Fog,Completed,February,0,Tuesday
+R00369,2025-09-30 16:48:00,San Francisco,Chicago,Uber Pool,29.95,91.7,50.45,Credit Card,4.8,Snow,Completed,September,16,Tuesday
+R00370,2025-07-09 01:44:00,Denver,Austin,UberXL,42.28,104.6,82.8,PayPal,4.2,Fog,Completed,July,1,Wednesday
+R00371,2025-03-10 08:30:00,Los Angeles,San Francisco,Uber Black,27.24,69.8,36.15,Credit Card,4.4,Clear,Completed,March,8,Monday
+R00372,2025-03-02 16:00:00,Austin,Los Angeles,Uber Green,36.35,86.2,40.25,Cash,4.3,Cloudy,Completed,March,16,Sunday
+R00373,2025-10-02 13:36:00,Seattle,Boston,Uber Green,18.37,38.3,32.22,Uber Wallet,4.0,Cloudy,Completed,October,13,Thursday
+R00374,2025-09-05 08:19:00,Atlanta,Seattle,Uber Green,18.4,36.7,39.72,Credit Card,4.5,Snow,Completed,September,8,Friday
+R00375,2025-03-24 03:13:00,Denver,Austin,Uber Black,36.2,96.3,67.3,Credit Card,3.3,Clear,Completed,March,3,Monday
+R00376,2025-03-16 15:59:00,Atlanta,Austin,UberX,3.63,7.7,6.14,Credit Card,4.4,Snow,Completed,March,15,Sunday
+R00377,2025-09-24 09:45:00,Atlanta,New York,UberXL,29.1,70.3,36.32,Uber Wallet,3.6,Clear,Completed,September,9,Wednesday
+R00378,2025-09-19 16:44:00,Los Angeles,Chicago,Uber Green,2.39,5.1,4.65,Debit Card,3.2,Cloudy,Completed,September,16,Friday
+R00379,2025-06-30 21:25:00,Austin,Los Angeles,Uber Comfort,1.48,4.1,5.6,Uber Wallet,3.6,Fog,Cancelled,June,21,Monday
+R00380,2025-06-28 11:52:00,Boston,Los Angeles,Uber Comfort,43.37,105.7,64.31,Credit Card,3.5,Snow,Completed,June,11,Saturday
+R00381,2025-10-14 02:32:00,Boston,Austin,UberX,36.29,113.9,76.49,Uber Wallet,3.5,Snow,No Show,October,2,Tuesday
+R00382,2025-10-16 15:49:00,Los Angeles,Austin,Uber Pool,30.93,94.5,65.0,Cash,3.2,Clear,Completed,October,15,Thursday
+R00383,2025-04-23 21:44:00,Los Angeles,Austin,Uber Pool,43.03,108.6,41.77,PayPal,3.5,Clear,Completed,April,21,Wednesday
+R00384,2025-06-25 02:35:00,Chicago,Denver,Uber Black,16.43,50.1,23.03,Debit Card,4.0,Rain,Completed,June,2,Wednesday
+R00385,2025-05-04 08:13:00,Los Angeles,Boston,UberXL,37.77,86.8,74.74,Credit Card,4.8,Snow,Completed,May,8,Sunday
+R00386,2025-10-05 01:54:00,Miami,Seattle,Uber Comfort,14.74,45.1,32.65,Uber Wallet,4.7,Snow,Completed,October,1,Sunday
+R00387,2025-09-19 08:25:00,Los Angeles,Chicago,UberX,24.04,57.5,53.5,Credit Card,4.0,Snow,Cancelled,September,8,Friday
+R00388,2025-03-31 14:07:00,Denver,Miami,Uber Black,31.26,56.8,39.2,Uber Wallet,3.2,Cloudy,Completed,March,14,Monday
+R00389,2025-05-13 05:35:00,Boston,Los Angeles,Uber Black,21.63,57.5,32.26,Cash,3.8,Snow,Completed,May,5,Tuesday
+R00390,2025-07-10 11:54:00,Austin,Boston,Uber Pool,8.75,17.4,16.93,Debit Card,4.6,Cloudy,Completed,July,11,Thursday
+R00391,2025-10-12 13:54:00,Austin,Los Angeles,UberXL,36.16,102.5,57.28,Credit Card,3.4,Snow,Completed,October,13,Sunday
+R00392,2025-11-19 16:34:00,Seattle,Denver,Uber Black,11.89,35.7,13.94,Credit Card,4.4,Clear,Completed,November,16,Wednesday
+R00393,2025-05-11 15:53:00,San Francisco,Denver,Uber Green,15.59,35.9,27.89,PayPal,3.7,Snow,Completed,May,15,Sunday
+R00394,2025-12-14 19:12:00,Atlanta,Denver,UberXL,44.09,96.9,60.81,Uber Wallet,4.0,Snow,Cancelled,December,19,Sunday
+R00395,2025-07-15 19:18:00,Miami,Chicago,UberXL,29.11,90.2,44.66,Uber Wallet,4.1,Clear,Completed,July,19,Tuesday
+R00396,2025-06-25 07:20:00,Seattle,Boston,Uber Green,12.62,34.1,18.31,Cash,4.6,Cloudy,Completed,June,7,Wednesday
+R00397,2025-09-24 14:26:00,Chicago,Los Angeles,UberX,6.33,13.5,10.27,Credit Card,3.4,Snow,Completed,September,14,Wednesday
+R00398,2025-02-02 15:35:00,New York,San Francisco,Uber Pool,23.96,76.5,27.3,Uber Wallet,3.3,Snow,Completed,February,15,Sunday
+R00399,2025-05-07 23:18:00,Miami,Chicago,UberXL,24.08,49.1,25.27,PayPal,4.7,Cloudy,Cancelled,May,23,Wednesday
+R00400,2025-08-28 17:59:00,Boston,Atlanta,Uber Pool,6.77,21.2,13.34,Uber Wallet,4.2,Fog,Completed,August,17,Thursday
+R00401,2025-11-24 20:34:00,Boston,Austin,Uber Pool,24.65,72.1,38.84,PayPal,3.8,Rain,Completed,November,20,Monday
+R00402,2025-01-01 16:52:00,Chicago,Austin,Uber Black,21.54,39.0,47.71,Cash,3.6,Snow,Completed,January,16,Wednesday
+R00403,2025-11-02 07:50:00,New York,Atlanta,Uber Black,9.13,27.7,15.91,Debit Card,3.3,Snow,Completed,November,7,Sunday
+R00404,2025-04-23 08:05:00,Austin,Los Angeles,Uber Comfort,34.59,106.3,69.95,PayPal,3.6,Fog,Completed,April,8,Wednesday
+R00405,2025-07-31 06:54:00,San Francisco,Los Angeles,UberXL,13.6,36.6,25.66,PayPal,4.4,Snow,Completed,July,6,Thursday
+R00406,2025-01-10 04:03:00,Denver,New York,UberXL,43.78,96.1,49.02,Cash,4.5,Rain,Completed,January,4,Friday
+R00407,2025-01-08 15:13:00,Seattle,Miami,Uber Black,35.53,88.7,51.63,Credit Card,3.7,Rain,Completed,January,15,Wednesday
+R00408,2025-07-20 02:34:00,Miami,Chicago,UberXL,40.39,86.8,58.89,Credit Card,3.2,Rain,Completed,July,2,Sunday
+R00409,2025-08-15 07:47:00,New York,Boston,Uber Pool,33.3,64.3,61.3,Debit Card,3.9,Cloudy,Cancelled,August,7,Friday
+R00410,2025-03-23 20:46:00,New York,Atlanta,Uber Comfort,6.2,15.3,10.49,PayPal,4.8,Rain,No Show,March,20,Sunday
+R00411,2025-05-01 20:27:00,Seattle,New York,UberXL,35.91,94.0,53.3,Debit Card,3.0,Clear,Completed,May,20,Thursday
+R00412,2025-12-20 15:44:00,Atlanta,Chicago,Uber Black,34.87,74.9,56.54,Uber Wallet,3.7,Clear,Completed,December,15,Saturday
+R00413,2025-11-27 04:44:00,Denver,San Francisco,UberXL,22.36,50.2,38.85,PayPal,4.6,Snow,Completed,November,4,Thursday
+R00414,2025-01-11 22:24:00,Seattle,Chicago,Uber Black,40.52,100.5,62.01,PayPal,4.1,Snow,Completed,January,22,Saturday
+R00415,2025-04-06 17:22:00,Seattle,Denver,Uber Black,39.15,103.3,81.53,Debit Card,3.1,Rain,Completed,April,17,Sunday
+R00416,2025-05-15 17:23:00,Miami,New York,Uber Green,23.16,65.5,49.93,Uber Wallet,4.7,Fog,Completed,May,17,Thursday
+R00417,2025-02-02 21:34:00,Austin,Los Angeles,Uber Comfort,31.0,89.0,36.61,PayPal,3.6,Cloudy,Completed,February,21,Sunday
+R00418,2025-09-25 21:04:00,New York,Los Angeles,UberXL,39.41,82.1,62.84,Credit Card,3.1,Snow,Completed,September,21,Thursday
+R00419,2025-09-27 19:44:00,Atlanta,Boston,UberX,16.99,45.0,19.36,Debit Card,4.3,Clear,Completed,September,19,Saturday
+R00420,2025-11-24 01:23:00,Denver,Austin,Uber Black,35.91,67.6,63.62,Uber Wallet,3.1,Clear,Completed,November,1,Monday
+R00421,2025-02-09 06:33:00,San Francisco,Chicago,Uber Green,11.01,25.8,15.17,Debit Card,4.1,Rain,Completed,February,6,Sunday
+R00422,2025-10-13 13:47:00,San Francisco,Austin,Uber Green,21.08,57.6,45.66,Debit Card,4.6,Fog,Completed,October,13,Monday
+R00423,2025-06-22 21:10:00,Denver,Miami,Uber Black,40.69,104.6,91.85,PayPal,3.8,Snow,Completed,June,21,Sunday
+R00424,2025-06-15 19:15:00,Atlanta,Denver,UberXL,17.38,44.7,34.97,PayPal,4.9,Snow,No Show,June,19,Sunday
+R00425,2025-01-01 23:02:00,Boston,New York,Uber Comfort,6.77,20.6,8.65,Debit Card,3.4,Cloudy,Completed,January,23,Wednesday
+R00426,2025-12-20 08:58:00,Denver,Atlanta,Uber Comfort,26.02,67.7,29.11,Cash,3.7,Rain,Completed,December,8,Saturday
+R00427,2025-10-26 07:14:00,Boston,Seattle,UberX,26.02,67.6,33.27,Credit Card,4.4,Snow,Completed,October,7,Sunday
+R00428,2025-12-20 22:36:00,San Francisco,Seattle,UberX,33.1,86.3,35.67,Credit Card,4.8,Cloudy,Completed,December,22,Saturday
+R00429,2025-08-11 13:59:00,San Francisco,Boston,Uber Green,29.65,78.4,29.63,Cash,3.1,Fog,Completed,August,13,Monday
+R00430,2025-10-04 18:09:00,Seattle,Atlanta,Uber Green,10.56,19.8,22.05,Cash,4.9,Fog,Completed,October,18,Saturday
+R00431,2025-02-16 07:27:00,Boston,Miami,UberXL,6.64,12.7,13.41,Credit Card,4.1,Cloudy,Completed,February,7,Sunday
+R00432,2025-09-14 13:49:00,Chicago,Los Angeles,Uber Pool,25.52,63.4,47.11,Debit Card,4.1,Fog,Completed,September,13,Sunday
+R00433,2025-02-06 08:49:00,Austin,Seattle,Uber Green,41.65,80.2,76.36,Cash,3.7,Rain,Completed,February,8,Thursday
+R00434,2025-11-01 20:01:00,Boston,Chicago,Uber Black,28.04,89.3,43.86,Debit Card,3.9,Rain,Completed,November,20,Saturday
+R00435,2025-07-11 04:48:00,San Francisco,Chicago,Uber Green,3.21,10.0,9.26,PayPal,3.0,Clear,Completed,July,4,Friday
+R00436,2025-08-30 00:21:00,Los Angeles,Atlanta,UberXL,9.81,24.8,14.63,Cash,4.2,Rain,Completed,August,0,Saturday
+R00437,2025-12-09 00:24:00,Atlanta,Denver,UberX,12.09,22.8,16.54,Uber Wallet,3.5,Snow,Completed,December,0,Tuesday
+R00438,2025-01-05 02:24:00,Boston,Austin,UberX,1.64,4.9,5.36,Debit Card,5.0,Fog,No Show,January,2,Sunday
+R00439,2025-02-20 10:31:00,Atlanta,Denver,UberX,9.04,22.6,16.02,Credit Card,3.1,Fog,Completed,February,10,Thursday
+R00440,2025-09-08 12:47:00,Chicago,New York,Uber Black,31.05,71.3,42.65,Uber Wallet,3.6,Clear,Completed,September,12,Monday
+R00441,2025-07-18 00:35:00,Boston,Los Angeles,UberXL,15.91,37.4,19.66,Cash,4.0,Fog,Cancelled,July,0,Friday
+R00442,2025-12-18 07:26:00,Los Angeles,Chicago,Uber Pool,43.7,134.3,60.54,Uber Wallet,3.3,Rain,Completed,December,7,Thursday
+R00443,2025-12-17 06:55:00,Chicago,Seattle,Uber Green,31.97,81.0,36.89,Debit Card,4.3,Fog,Cancelled,December,6,Wednesday
+R00444,2025-06-12 02:35:00,Denver,San Francisco,UberXL,14.84,45.0,29.88,PayPal,4.8,Snow,No Show,June,2,Thursday
+R00445,2025-06-05 14:47:00,Boston,Chicago,UberXL,5.52,11.4,12.94,Uber Wallet,4.2,Fog,Completed,June,14,Thursday
+R00446,2025-04-29 19:14:00,Los Angeles,New York,Uber Black,4.31,12.5,7.13,Uber Wallet,3.9,Cloudy,Completed,April,19,Tuesday
+R00447,2025-07-18 15:30:00,Chicago,Los Angeles,UberXL,10.8,25.6,25.82,PayPal,4.9,Rain,Completed,July,15,Friday
+R00448,2025-04-14 06:04:00,Chicago,Denver,Uber Comfort,22.46,50.6,36.07,Debit Card,3.9,Clear,Completed,April,6,Monday
+R00449,2025-07-14 23:20:00,Austin,Atlanta,Uber Comfort,29.15,81.2,30.19,Credit Card,3.9,Clear,Cancelled,July,23,Monday
+R00450,2025-05-06 16:34:00,Austin,New York,Uber Comfort,17.92,51.5,41.05,Debit Card,3.6,Snow,Cancelled,May,16,Tuesday
+R00451,2025-05-27 14:10:00,Austin,Boston,Uber Comfort,41.42,114.6,88.44,Cash,4.7,Snow,Completed,May,14,Tuesday
+R00452,2025-09-14 03:11:00,Atlanta,Denver,UberXL,18.17,40.9,19.44,Cash,4.2,Rain,Cancelled,September,3,Sunday
+R00453,2025-02-16 08:20:00,Chicago,San Francisco,UberX,5.85,14.2,10.53,Uber Wallet,4.4,Fog,Completed,February,8,Sunday
+R00454,2025-03-23 12:35:00,Austin,New York,UberXL,41.12,106.6,74.76,Debit Card,3.3,Rain,Completed,March,12,Sunday
+R00455,2025-12-31 01:26:00,Boston,Seattle,Uber Green,34.77,84.3,62.11,Credit Card,4.8,Rain,Completed,December,1,Wednesday
+R00456,2025-05-10 00:29:00,Miami,Denver,Uber Comfort,36.49,96.7,58.75,Debit Card,4.2,Snow,Completed,May,0,Saturday
+R00457,2025-08-15 02:38:00,Atlanta,New York,UberXL,39.79,87.1,70.83,Debit Card,3.1,Rain,Completed,August,2,Friday
+R00458,2025-06-28 01:09:00,New York,Seattle,Uber Black,41.48,77.5,62.32,Debit Card,3.3,Cloudy,Completed,June,1,Saturday
+R00459,2025-12-21 22:38:00,Atlanta,Denver,UberXL,43.51,124.0,62.03,Credit Card,3.2,Cloudy,Completed,December,22,Sunday
+R00460,2025-07-14 02:48:00,Austin,Atlanta,UberX,13.74,27.3,27.27,PayPal,3.7,Snow,Completed,July,2,Monday
+R00461,2025-12-23 06:39:00,New York,Chicago,Uber Comfort,33.05,88.6,74.66,Cash,4.4,Fog,Cancelled,December,6,Tuesday
+R00462,2025-12-28 09:27:00,Atlanta,Seattle,Uber Black,24.02,76.7,35.17,Debit Card,4.2,Snow,Completed,December,9,Sunday
+R00463,2025-11-20 15:31:00,Chicago,Boston,Uber Green,13.64,28.2,16.87,Cash,4.3,Clear,Completed,November,15,Thursday
+R00464,2025-04-17 19:26:00,Austin,New York,Uber Black,16.25,47.6,21.61,Debit Card,4.4,Cloudy,Completed,April,19,Thursday
+R00465,2025-06-07 09:32:00,Denver,Seattle,UberX,5.83,13.2,10.75,Uber Wallet,4.2,Clear,Completed,June,9,Saturday
+R00466,2025-04-10 10:53:00,Seattle,Denver,Uber Pool,36.04,97.4,57.5,Cash,4.8,Fog,Cancelled,April,10,Thursday
+R00467,2025-08-25 13:59:00,New York,Atlanta,Uber Black,25.77,70.9,44.29,Credit Card,3.4,Cloudy,Completed,August,13,Monday
+R00468,2025-07-01 02:09:00,Boston,New York,Uber Black,44.28,118.5,90.84,Uber Wallet,4.2,Rain,Completed,July,2,Tuesday
+R00469,2025-06-07 22:54:00,Seattle,New York,Uber Black,19.09,47.6,25.58,Cash,4.7,Cloudy,Completed,June,22,Saturday
+R00470,2025-06-04 05:07:00,Seattle,New York,UberXL,41.17,99.7,40.89,Cash,4.8,Rain,Completed,June,5,Wednesday
+R00471,2025-09-05 23:55:00,Denver,Boston,Uber Black,7.13,21.5,16.54,Uber Wallet,4.4,Rain,Completed,September,23,Friday
+R00472,2025-01-19 14:24:00,Denver,San Francisco,UberX,14.55,27.1,31.64,Credit Card,3.7,Clear,Completed,January,14,Sunday
+R00473,2025-12-04 23:19:00,New York,Seattle,Uber Green,40.23,90.5,48.78,PayPal,4.1,Snow,Completed,December,23,Thursday
+R00474,2025-05-20 04:10:00,Boston,San Francisco,UberX,43.16,111.5,47.09,Uber Wallet,3.7,Cloudy,Completed,May,4,Tuesday
+R00475,2025-12-27 09:36:00,Los Angeles,Chicago,UberX,14.56,44.4,25.84,Credit Card,3.3,Snow,Cancelled,December,9,Saturday
+R00476,2025-01-26 03:24:00,New York,Chicago,Uber Pool,18.12,50.5,39.8,Cash,4.2,Cloudy,Completed,January,3,Sunday
+R00477,2025-04-12 22:48:00,Denver,San Francisco,Uber Pool,25.9,50.0,52.83,Cash,3.2,Cloudy,Completed,April,22,Saturday
+R00478,2025-12-30 14:30:00,Los Angeles,Boston,UberXL,38.86,103.5,83.59,Cash,3.4,Cloudy,Completed,December,14,Tuesday
+R00479,2025-06-16 14:31:00,New York,Chicago,Uber Pool,5.79,14.3,14.08,PayPal,4.5,Fog,Completed,June,14,Monday
+R00480,2025-09-18 03:25:00,San Francisco,Austin,Uber Comfort,29.51,85.9,49.5,Cash,4.2,Rain,Completed,September,3,Thursday
+R00481,2025-10-08 05:30:00,Austin,San Francisco,Uber Black,10.0,27.7,17.1,Cash,4.1,Cloudy,Completed,October,5,Wednesday
+R00482,2025-05-01 05:42:00,San Francisco,Denver,UberX,26.97,66.0,46.23,Cash,3.4,Snow,Completed,May,5,Thursday
+R00483,2025-02-25 21:52:00,Atlanta,Austin,Uber Black,22.65,61.7,25.55,Debit Card,4.8,Clear,Completed,February,21,Tuesday
+R00484,2025-12-05 04:28:00,Denver,Boston,Uber Pool,28.01,68.0,35.2,PayPal,3.6,Cloudy,Cancelled,December,4,Friday
+R00485,2025-08-11 22:58:00,Seattle,San Francisco,Uber Comfort,1.16,3.7,4.15,Debit Card,4.7,Clear,Completed,August,22,Monday
+R00486,2025-10-09 01:00:00,Denver,Seattle,UberX,38.87,117.1,49.37,Uber Wallet,3.8,Cloudy,Completed,October,1,Thursday
+R00487,2025-07-27 12:27:00,Denver,Los Angeles,Uber Green,8.46,16.9,16.22,PayPal,4.7,Rain,Completed,July,12,Sunday
+R00488,2025-12-10 04:08:00,New York,Chicago,Uber Green,1.49,4.2,4.78,Cash,4.9,Rain,Completed,December,4,Wednesday
+R00489,2025-11-25 13:55:00,Miami,Austin,Uber Comfort,8.75,22.0,16.65,Cash,3.8,Rain,Completed,November,13,Tuesday
+R00490,2025-11-06 00:36:00,Miami,Los Angeles,Uber Green,22.98,54.6,39.5,PayPal,3.1,Clear,Completed,November,0,Thursday
+R00491,2025-12-27 11:07:00,Atlanta,Miami,Uber Green,4.34,12.2,9.38,PayPal,3.9,Clear,Completed,December,11,Saturday
+R00492,2025-11-09 02:15:00,Miami,San Francisco,Uber Green,28.81,84.0,40.13,Credit Card,4.8,Fog,Completed,November,2,Sunday
+R00493,2025-08-29 14:32:00,Miami,Seattle,Uber Pool,16.4,52.0,23.54,Debit Card,3.1,Fog,Completed,August,14,Friday
+R00494,2025-10-16 08:03:00,Miami,Chicago,Uber Comfort,3.08,9.8,8.51,Uber Wallet,3.1,Snow,Completed,October,8,Thursday
+R00495,2025-09-16 02:54:00,Boston,Seattle,UberXL,28.02,61.2,37.08,Credit Card,4.2,Fog,Completed,September,2,Tuesday
+R00496,2025-12-04 14:23:00,Chicago,Seattle,Uber Green,11.24,23.1,20.32,Credit Card,3.7,Clear,No Show,December,14,Thursday
+R00497,2025-11-01 04:53:00,Miami,Austin,Uber Pool,11.32,27.4,22.07,Debit Card,4.2,Cloudy,Completed,November,4,Saturday
+R00498,2025-05-16 03:03:00,Chicago,Denver,Uber Pool,21.85,53.9,49.1,Uber Wallet,3.5,Snow,Completed,May,3,Friday
+R00499,2025-03-16 16:55:00,Austin,New York,Uber Black,41.78,101.5,76.95,Uber Wallet,4.4,Clear,Completed,March,16,Sunday
+R00500,2025-09-30 20:22:00,Austin,Boston,Uber Black,12.75,37.3,18.21,Uber Wallet,3.8,Rain,Completed,September,20,Tuesday
